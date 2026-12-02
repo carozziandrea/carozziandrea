@@ -22,7 +22,7 @@
 * **[UrbanReach](https://github.com/carozziandrea/UrbanReach)**: A spatial *FastAPI* web API that evaluates the "15-Minute City" model by combining geospatial APIs and graph-based pathfinding to estimate pedestrian accessibility.
 * **[ChessPassport](https://github.com/carozziandrea/ChessPassport)**: A *Flask* web app that scrapes and visualizes a Chess.com user's Passport awards on an interactive world map.
 * **Advent of Code Collection**: My yearly journey through algorithmic challenges.
-  **[2020](https://github.com/carozziandrea/AdventOfCode2020)**, **[2021](https://github.com/carozziandrea/AdventOfCode2021)**, **[2022](https://github.com/carozziandrea/AdventOfCode2022)**, **[2023](https://github.com/carozziandrea/AdventOfCode2023)**, **[2024](https://github.com/carozziandrea/AdventOfCode2024)**, **[2025](https://github.com/carozziandrea/AdventOfCode2025)**.
+  **[2020](https://github.com/carozziandrea/AdventOfCode2020)**, **[2021](https://github.com/carozziandrea/AdventOfCode2021)**, **[2022](https://github.com/carozziandrea/AdventOfCode2022)**, **[2023](https://github.com/carozziandrea/AdventOfCode2023)**, **[2024](https://github.com/carozziandrea/AdventOfCode2024)**, **[2025](https://github.com/carozziandrea/AdventOfCode2025)**,  **[2026](https://github.com/carozziandrea/AdventOfCode2026)**.
 
 ---
 
